@@ -26,18 +26,9 @@ My main responsibility was developing the central hub. I worked on managing park
 
 I also collaborated with my teammates to integrate the gate controllers with the central hub and troubleshoot communication issues.
 
-## Challenges and Problem Solving
-
-One challenge we encountered was keeping the parking count accurate when vehicles entered the parking lot. In some cases, the number of available spaces would increase again even after an entry was expected to be confirmed.
-
-Troubleshooting this issue involved examining the communication between the gate controllers and the central hub, particularly how entry requests, confirmations, and cancellations were handled.
-
 ## Project Visuals
 
 ![Parking Lot Management System](IMG_5028.jpeg)
 
 The image above shows my central hub in operation. The LCD displays 10 available parking spaces and an OPEN status. The green LED indicates that parking spaces are available.
 
-## Reflection
-
-This project helped me develop a better understanding of embedded systems, communication between microcontrollers, hardware integration, and teamwork. It also taught me the importance of testing individual components before integrating them into a larger system.
