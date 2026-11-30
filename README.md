@@ -34,7 +34,7 @@ Troubleshooting this issue involved examining the communication between the gate
 
 ## Project Visuals
 
-![Parking Lot Management System](parking-system.jpg)
+![Parking Lot Management System](IMG_5028.jpeg)
 
 The image above shows the Arduino-based parking management prototype.
 
