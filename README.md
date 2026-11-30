@@ -36,7 +36,7 @@ Troubleshooting this issue involved examining the communication between the gate
 
 ![Parking Lot Management System](IMG_5028.jpeg)
 
-The image above shows the Arduino-based parking management prototype.
+The image above shows my central hub in operation. The LCD displays 10 available parking spaces and an OPEN status. The green LED indicates that parking spaces are available.
 
 ## Reflection
 
