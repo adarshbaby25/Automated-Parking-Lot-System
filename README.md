@@ -4,7 +4,7 @@
 
 The Automated Parking Lot Management System is designed to monitor parking availability and manage vehicles entering and exiting a parking lot. The system uses three Arduino microcontrollers that communicate with each other to track available parking spaces and prevent vehicles from entering when the parking lot is full.
 
-## Tools and Technologies
+## Materials Used
 
 - Arduino Uno R3
 - C/C++
